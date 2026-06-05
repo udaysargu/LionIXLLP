@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="140.819" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-06-05T08:48:53.235665100Z">
+<testcase classname="Employees module" name="verify Employees page functionality" time="40.274">
+<system-out><![CDATA[
+Given i open browser with url "http://localhost:3000".......................passed
+Then i should see home page.................................................passed
+And i click login page......................................................passed
+When i enter emailid as "admin1@gmail.com"..................................passed
+And i enter password as "123456"............................................passed
+And i click login...........................................................passed
+Then i should see admin module..............................................passed
+And i click on dashboard....................................................passed
+Then it should redirect to company dashboard................................passed
+And i click on Employees....................................................passed
+Then it should redirected to Employees page.................................passed
+And i enter employee name in search bar as "Meera Reddy"....................passed
+Then i should see the employee on the screen................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Billings module" name="verify billings page functionality" time="46.943">
+<system-out><![CDATA[
+Given i open browser with url "http://localhost:3000".......................passed
+Then i should see home page.................................................passed
+And i click login page......................................................passed
+When i enter emailid as "admin1@gmail.com"..................................passed
+And i enter password as "123456"............................................passed
+And i click login...........................................................passed
+Then i should see admin module..............................................passed
+And i click on dashboard....................................................passed
+Then it should redirect to company dashboard................................passed
+And i click on Billing......................................................passed
+Then it should redirected to Billing page...................................passed
+When i click on new invoice button..........................................passed
+And i enter client name as "UdaySoftTech"...................................passed
+And i enter amount as "1,00,00,000".........................................passed
+And i enter due date as "05 june 2026"......................................passed
+And i select status as "Paid"...............................................passed
+When i click on create invoice..............................................passed
+Then i should see new incoice in Billing table..............................passed
+And i refresh the page......................................................passed
+Then i should see the created invoice.......................................passed
+When i enter client name in serach bar as "Global Traders"..................passed
+Then i should see the client on the screen..................................passed
+And i click on delete button................................................passed
+Then i should see no clients appear on screen...............................passed
+And i refresh the page......................................................passed
+Then i can not see deleted incoice in Billing table.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="CampusDrive module" name="verify CampusDrive page functionality" time="18.847">
+<system-out><![CDATA[
+Given i open browser with url "http://localhost:3000".......................passed
+Then i should see home page.................................................passed
+And i click login page......................................................passed
+When i enter emailid as "admin1@gmail.com"..................................passed
+And i enter password as "123456"............................................passed
+And i click login...........................................................passed
+Then i should see admin module..............................................passed
+And i click on dashboard....................................................passed
+Then it should redirect to company dashboard................................passed
+And i click on CampusDrive..................................................passed
+Then it should redirected to CampusDrive page...............................passed
+And i click on create drive button..........................................passed
+When i enter drive title as "LionIX"........................................passed
+And i enter university name as "Osmania university".........................passed
+And i enter role as "Software Tester".......................................passed
+And i enter venue as "Hyderabad"............................................passed
+And i enter date as "11-08-2026"............................................passed
+And i enter time as "10.00AM"...............................................passed
+And i click on create drive Button..........................................passed
+Then i should see campusDrive on the screen.................................passed
+And i click on add candidate button.........................................passed
+And i enter full name as "uday".............................................passed
+And i enter email address as "uday@gmail.com"...............................passed
+And i enter phone number as "9876543210"....................................passed
+And i click add candidate buttonn...........................................passed
+Then i should see candidate on display......................................passed
+And i click on send button..................................................passed
+And i click delete icon.....................................................passed
+When i refresh the page.....................................................passed
+Then i shoud see  created drive.............................................passed
+Then i should see all drives................................................passed
+And i click on delete icon..................................................passed
+And i refresh the page......................................................passed
+Then i can not see deleted drive on screen..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Employee Login module" name="verify Employee Login page functionality" time="11.319">
+<system-out><![CDATA[
+Given i open browser with url "http://localhost:3000".......................passed
+Then i should see home page.................................................passed
+And i click login page......................................................passed
+When i enter emailid as "employee1@gmail.com"...............................passed
+And i enter password as "123456"............................................passed
+And i click login...........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Nottifications module" name="verify Nottifications page functionality" time="22.77">
+<system-out><![CDATA[
+Given i open browser with url "http://localhost:3000".......................passed
+Then i should see home page.................................................passed
+And i click login page......................................................passed
+When i enter emailid as "admin1@gmail.com"..................................passed
+And i enter password as "123456"............................................passed
+And i click login...........................................................passed
+Then i should see admin module..............................................passed
+And i click on dashboard....................................................passed
+Then it should redirect to company dashboard................................passed
+And i click on Nottifications...............................................passed
+Then it should redirected to Nottification page.............................passed
+When i click on mark all read button........................................passed
+And i click on x button.....................................................passed
+Then i can not see the deleted nottification on screen......................passed
+When i refresh the page.....................................................passed
+Then i can not see the deleted nottification on secreen.....................passed
+When i click on un read msgs................................................passed
+Then i should see unread msgs...............................................passed
+And i click on read button..................................................passed
+And i click on delete x icon................................................passed
+Then i refresh the page.....................................................passed
+When i click on un read msgs................................................passed
+Then i can not see deleted unread msg.......................................passed
+And i click on success msgs.................................................passed
+Then i should see success msgs..............................................passed
+And i click on success read button..........................................passed
+And i click on deleete icon.................................................passed
+Then i refresh the page.....................................................passed
+And i click on success msgs.................................................passed
+Then i can not see the deleted success msg..................................passed
+]]></system-out>
+</testcase>
+</testsuite>

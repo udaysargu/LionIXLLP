@@ -1,0 +1,14 @@
+
+<suite name="LionIX Test Suite">
+
+    <test name="All Features">
+
+        <classes>
+
+            <class name="testrunners.TestRunner"/>
+
+        </classes>
+
+    </test>
+
+</suite>

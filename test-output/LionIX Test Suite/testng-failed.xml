@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [LionIX Test Suite]">
+  <test thread-count="5" name="All Features(failed)">
+    <classes>
+      <class name="testrunners.TestRunner">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="2"/>
+        </methods>
+      </class> <!-- testrunners.TestRunner -->
+    </classes>
+  </test> <!-- All Features(failed) -->
+</suite> <!-- Failed suite [LionIX Test Suite] -->
